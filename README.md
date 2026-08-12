@@ -10,8 +10,7 @@
 
 A production-shaped Django REST Framework backend for an online store: browse products, manage a cart, check out into an order, and leave reviews. Built to demonstrate backend fundamentals a client can verify in minutes — JWT auth, real permission boundaries, a transactional checkout, automated tests, and a one-command Docker setup.
 
-**Live demo:** _add your deployed URL here after following the [Deployment](#deployment) section_
-**API docs (Swagger UI):** `/api/docs/`
+**Live demo:** [https://ecommerce-api-qlbr.onrender.com/api/docs/](https://ecommerce-api-qlbr.onrender.com/api/docs/)
 
 ## Features
 
