@@ -15,10 +15,12 @@ RUN pip install --no-cache-dir -r requirements.txt
 COPY . .
 
 RUN mkdir -p staticfiles media \
+    && chmod +x entrypoint.sh \
     && useradd --create-home appuser \
     && chown -R appuser:appuser /app
 USER appuser
 
 EXPOSE 8000
 
+ENTRYPOINT ["./entrypoint.sh"]
 CMD ["gunicorn", "config.wsgi:application", "--bind", "0.0.0.0:8000", "--workers", "3"]
